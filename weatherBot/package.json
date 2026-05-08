@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "bot": "nodemon weather"
+    "bot": "nodemon weather",
+    "kibla": "nodemon olayer"
   },
   "keywords": [],
   "author": "",

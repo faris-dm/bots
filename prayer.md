@@ -45,3 +45,5 @@ bot.command("location",
 make the bot to lisen for specifc command which is called location
 then the ctx or the context of the user info
 then create a btn and dispears
+
+

@@ -46,7 +46,10 @@ bot.command("location", (ctx) => {
   const userId = ctx.from.id;
   return ctx.reply("share your location", {
     reply_markup: {
-      keyboard: [[{ text: "share my location", request_location: true }]],
+      keyboard: [
+        [{ text: "share my location", request_location: true }],
+        [{ text: "🔙 Back" }],
+      ],
       resize_keyboard: true,
       one_time_keyboard: false,
     },

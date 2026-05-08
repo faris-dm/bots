@@ -12,28 +12,6 @@ const userState = {};
 
 
 
-// bot.command("paris", (ctx) => {
-//   ctx.reply("Fetching the current weather for Paris... 🌤");
-//   // Here you would call your Weather API function
-// });
-
-// bot.on("text", (ctx) => {
-//   const message = ctx.message.text.toLowerCase();
-//   if (message.includes("man")) {
-//     ctx.reply(" You will be a good dev i know");
-//   }
-// });
-
-// bot.on("text", (ctx) => {
-//   const message = ctx.message.text.toLowerCase();
-//   if (message.includes("hi")) {
-//     ctx.reply(" say Aslamu alakum  ur Muslim");
-//   }
-// });
-
-
-
-
 bot.start((item) => {
   const wellcomMessage =
     "Welcome to the Weather Buddy Bot,I can help you track weather and local time across the world, please Enter the  city  name you want to know the current Weather Condition of";
