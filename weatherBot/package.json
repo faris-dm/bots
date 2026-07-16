@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "bot": "nodemon weather",
-    "kibla": "nodemon olayer"
+    "kibla": "nodemon prayer"
   },
   "keywords": [],
   "author": "",
